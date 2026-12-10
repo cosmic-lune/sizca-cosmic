@@ -358,6 +358,7 @@ footer a{text-decoration:none;color:rgba(255,255,255,.85)}
 .philo li:last-child .philo-n{background:var(--deep);border-color:var(--deep);color:var(--gold-soft)}
 .philo h3{font-size:1.25rem;margin:10px 0 8px}
 .philo p{color:var(--ink-soft)}
+.philo p+p{margin-top:14px}
 .philo-close{margin:48px auto 0;max-width:720px;text-align:center;font-size:1.08rem;line-height:2.1;color:var(--deep);font-weight:600;padding:28px 24px;border-top:1px solid var(--gold-soft);border-bottom:1px solid var(--gold-soft)}
 @media (max-width:520px){
   .philo::before{left:21px}
