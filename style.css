@@ -347,3 +347,23 @@ footer a{text-decoration:none;color:rgba(255,255,255,.85)}
 .card .meta b{font-weight:600;color:var(--deep);font-size:1.05rem}
 .was{white-space:nowrap}
 @media (max-width:520px){.price-line .was + b{margin-left:auto}}
+
+/* philosophy */
+.philosophy{background:linear-gradient(180deg,var(--sky),#fff)}
+.philo{list-style:none;position:relative;margin:0 auto;max-width:720px}
+.philo::before{content:"";position:absolute;left:27px;top:28px;bottom:28px;width:1px;background:linear-gradient(var(--gold-soft),var(--gold),var(--gold-soft))}
+.philo li{position:relative;padding:0 0 36px 84px}
+.philo li:last-child{padding-bottom:0}
+.philo-n{position:absolute;left:0;top:0;width:56px;height:56px;border-radius:50%;background:#fff;border:1px solid var(--gold);color:var(--gold);display:flex;align-items:center;justify-content:center;font-family:"Cormorant Garamond",serif;font-size:1.25rem;letter-spacing:.06em}
+.philo li:last-child .philo-n{background:var(--deep);border-color:var(--deep);color:var(--gold-soft)}
+.philo h3{font-size:1.25rem;margin:10px 0 8px}
+.philo p{color:var(--ink-soft)}
+.philo-close{margin:48px auto 0;max-width:720px;text-align:center;font-size:1.08rem;line-height:2.1;color:var(--deep);font-weight:600;padding:28px 24px;border-top:1px solid var(--gold-soft);border-bottom:1px solid var(--gold-soft)}
+@media (max-width:520px){
+  .philo::before{left:21px}
+  .philo li{padding-left:64px}
+  .philo-n{width:44px;height:44px;font-size:1.05rem}
+  .philo h3{margin-top:6px;font-size:1.12rem}
+  .philo-close{font-size:1rem;padding:22px 4px}
+}
+.philo-close{text-wrap:balance;word-break:auto-phrase}.philo::before{bottom:auto;height:calc(100% - 120px)}
